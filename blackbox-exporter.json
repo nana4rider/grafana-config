@@ -1412,7 +1412,9 @@
     "links": [],
     "liveNow": false,
     "preload": false,
-    "tags": [],
+    "tags": [
+      "healthcheck"
+    ],
     "timeSettings": {
       "autoRefresh": "10s",
       "autoRefreshIntervals": [
