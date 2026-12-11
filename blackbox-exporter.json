@@ -1433,7 +1433,7 @@
       "timezone": "browser",
       "to": "now"
     },
-    "title": "Blackbox Exporter 2",
+    "title": "Blackbox Exporter",
     "variables": [
       {
         "kind": "IntervalVariable",
