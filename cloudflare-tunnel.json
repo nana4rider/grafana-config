@@ -838,7 +838,9 @@
       }
     },
     "preload": false,
-    "tags": [],
+    "tags": [
+      "cloudflared"
+    ],
     "timeSettings": {
       "autoRefresh": "",
       "autoRefreshIntervals": [
